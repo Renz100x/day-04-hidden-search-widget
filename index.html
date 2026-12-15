@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Search Widget</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="search">
+
+        <input
+            type="search"
+            class="input"
+            id="search-input"
+            placeholder="Search..."
+            aria-label="Search"
+            autocomplete="off"
+            tabindex="-1"
+        >
+
+        <button
+            type="button"
+            class="btn"
+            aria-label="Open search"
+            aria-expanded="false"
+            aria-controls="search-input">
+
+            <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="16" y1="16" x2="21" y2="21"></line>
+
+            </svg>
+
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
